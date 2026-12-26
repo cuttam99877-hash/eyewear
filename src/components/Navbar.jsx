@@ -31,7 +31,7 @@ function Navbar() {
 
                 {/* Dropdown */}
                 <div
-                  className={`absolute left-0 top-full z-50 hidden group-hover:flex group-focus-within:flex justify-center gap-16 bg-white p-8 shadow-lg ${
+                  className={`absolute left-0 top-full z-50 hidden group-hover:flex group-focus-within:flex justify-center gap-16 bg-white p-8 shadow-sm ${
                     isSmall ? "w-64" : "w-full"
                   }`}
                 >
